@@ -74,11 +74,8 @@ For classroom use, the game can keep an activity log in [xAPI](https://xapi.com/
 - **What it records:** the start of the game (mode, teams and their players, number of concepts, time limit, whether forbidden words are shown), every concept played (who, which team, whether it was guessed, how long it took, how it was marked: sensor, button or time, the round, and its forbidden words and definition) and the final score.
 - **Identification:** the player's name is always asked for. The email and an ID number can each be "Don't ask", "Optional" or "Required".
 - **Consent:** when the log is on, the game asks you to confirm that the players know their activity is being recorded before you can start.
-<<<<<<< HEAD
-- **Download:** the log is downloaded as a `.json` file from the final screen, ready to import into a Learning Record Store (LRS) or to analyse. On iPhone the Share menu opens so you can choose "Save to Files". If the game is open inside another app (the campus app, a social network…), it warns that it must be opened in Safari or Chrome. As a last resort, **Copy the log** copies it as text.
-=======
-- **Download:** the log is downloaded as a `.json` file from the final screen, ready to open in the [analysis panel](#analysis-panel) or to import into a Learning Record Store (LRS).
->>>>>>> 7b58d2af6603d96719c9af96547ff28ffa9c00dd
+- **Download:** the log is downloaded as a `.json` file from the final screen, ready to open in the [analysis panel](#analysis-panel) or to import into a Learning Record Store (LRS). On iPhone the Share menu opens so you can choose "Save to Files". If the game is open inside another app (the campus app, a social network…), it warns that it must be opened in Safari or Chrome. As a last resort, **Copy the log** copies it as text.
+- **Sending to the LRS:** when the log is on, every statement is also sent to the INDESS Learning Record Store (LRS) at the University of Cádiz, grouped under the activity `https://lorenagmad.github.io/Guess-My-What`. Without a connection, it is queued on the device and sent when the connection returns or the game is opened again. With "No log" nothing is sent.
 - **Format:** the field names and response values are the same in both languages, so logs from Spanish and English games can be analysed together. The verb and activity names are written in the game's language and tagged with it (`es-ES` or `en-US`).
 
 To use the game outside the classroom, ask only for the name and leave the log off.

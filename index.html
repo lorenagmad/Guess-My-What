@@ -369,7 +369,7 @@ textarea{font-weight:600;font-size:16px;line-height:1.6;white-space:pre;overflow
       <button class="btn" id="pAdd" data-i18n="pAdd">Añadir participante</button>
     </div>
     <div class="teams" id="pTeams"></div>
-    <label class="f hidden" id="pConsentL" style="grid-template-columns:auto 1fr;align-items:start;font-weight:400"><input type="checkbox" id="pConsent" style="width:22px;height:22px;margin-top:3px"><span data-i18n="consent">Los participantes saben que su actividad en el juego se guarda en un archivo de registro junto a los datos que han indicado.</span></label>
+    <label class="f hidden" id="pConsentL" style="grid-template-columns:auto 1fr;align-items:start;font-weight:400"><input type="checkbox" id="pConsent" style="width:22px;height:22px;margin-top:3px"><span data-i18n="consent">Los participantes saben que su actividad en el juego se guarda en un registro, junto a los datos que han indicado, y se envía al servidor de la Universidad de Cádiz.</span></label>
     <p class="err" id="pErr2"></p>
     <div class="row"><button class="btn sec" data-go="setup" data-i18n="back">Volver</button><button class="btn" id="toToss" style="flex:1" data-i18n="toToss">Ir al sorteo</button></div>
   </div>
@@ -416,11 +416,11 @@ es:{docTitle:'Guess My What?!',
   lblPer:'Conceptos por equipo',smPer:'Déjalo en «Todos» para usar la lista completa.',perAll:'Todos',
   idTitle:'Identificación y registro',idNote:'El nombre siempre se pide. Para usarlo fuera del aula, deja solo el nombre y desactiva el registro.',
   lblEmail:'Correo electrónico',askNo:'No pedir',askOpt:'Opcional',askReq:'Obligatorio',
-  lblXapi:'Registro de actividad (xAPI)',smXapi:'Guarda cada concepto jugado: quién, qué equipo, si se acertó y cuánto tardó. Se descarga al final.',xapiOff:'Sin registro',xapiOn:'Con registro',
+  lblXapi:'Registro de actividad (xAPI)',smXapi:'Guarda cada concepto jugado: quién, qué equipo, si se acertó y cuánto tardó. Se envía al servidor de registro de la Universidad de Cádiz y además se puede descargar al final.',xapiOff:'Sin registro',xapiOn:'Con registro',
   moveTitle:'Movimiento del móvil',moveHelpTimed:'Con el móvil en la frente: inclínalo hacia abajo si aciertas y hacia arriba para pasar. Pruébalo aquí antes de jugar.',moveHelpConcept:'Boca abajo en la mesa = acertado. Boca arriba = no acertado. Pruébalo aquí antes de jugar.',
   sTest:'Probar el movimiento',notTested:'Sin probar',lblFb:'Botones de respaldo durante el turno',smFb:'Por si algún móvil no tiene sensores.',fbShow:'Mostrar',fbHide:'Ocultar',
   back:'Volver',toPlayers:'Siguiente: participantes',playersTitle:'Participantes',lblName:'Nombre',email:'Correo',emailOpt:'Correo (opcional)',dni:'DNI o documento',dniOpt:'DNI o documento (opcional)',
-  lblTeam:'Equipo',pAdd:'Añadir participante',consent:'Los participantes saben que su actividad en el juego se guarda en un archivo de registro junto a los datos que han indicado.',toToss:'Ir al sorteo',
+  lblTeam:'Equipo',pAdd:'Añadir participante',consent:'Los participantes saben que su actividad en el juego se guarda en un registro, junto a los datos que han indicado, y se envía al servidor de la Universidad de Cádiz.',toToss:'Ir al sorteo',
   tossTitle:'¿Quién empieza?',tossLine:'Cara empieza <b>{a}</b>. Cruz empieza <b>{b}</b>.',heads:'Cara',tails:'Cruz',flip:'Lanzar la moneda',startGame:'Empezar a jugar',tossRes:'¡{side}! Empieza {team}.',pause:'Pausa',
 modeThree:'Tres rondas',modeHelpThree:'Los mismos conceptos se juegan tres veces: primero se explican libremente, luego con una sola palabra y al final solo con mímica. Los equipos se turnan con tiempo hasta acabar los conceptos de cada ronda.',timeTurn:'Tiempo de cada turno',
   lblForb:'Palabras prohibidas',forbOn:'Mostrar',forbOff:'No mostrar',smForb:'Aparecen debajo del concepto (si las has escrito). Si alguien dice una, el concepto cuenta como no acertado o se pasa.',noSay:'No digas:',
@@ -461,11 +461,11 @@ en:{docTitle:'Guess My What?!',
   lblPer:'Concepts per team',smPer:'Leave it on “All” to use the whole list.',perAll:'All',
   idTitle:'Identification and logging',idNote:'The name is always required. To use the game outside the classroom, ask only for the name and turn logging off.',
   lblEmail:'Email',askNo:'Don’t ask',askOpt:'Optional',askReq:'Required',
-  lblXapi:'Activity log (xAPI)',smXapi:'Records every concept played: who, which team, whether it was guessed and how long it took. You download it at the end.',xapiOff:'No log',xapiOn:'Keep a log',
+  lblXapi:'Activity log (xAPI)',smXapi:'Records every concept played: who, which team, whether it was guessed and how long it took. It is sent to the University of Cádiz log server and can also be downloaded at the end.',xapiOff:'No log',xapiOn:'Keep a log',
   moveTitle:'Phone movement',moveHelpTimed:'With the phone on your forehead: tilt it down when you get it right and up to pass. Try it here before playing.',moveHelpConcept:'Face down on the table = correct. Face up = missed. Try it here before playing.',
   sTest:'Test the movement',notTested:'Not tested',lblFb:'Backup buttons during the turn',smFb:'In case a phone has no motion sensors.',fbShow:'Show',fbHide:'Hide',
   back:'Back',toPlayers:'Next: players',playersTitle:'Players',lblName:'Name',email:'Email',emailOpt:'Email (optional)',dni:'ID number',dniOpt:'ID number (optional)',
-  lblTeam:'Team',pAdd:'Add player',consent:'The players know that their activity in the game is saved in a log file together with the details they have entered.',toToss:'Go to the coin toss',
+  lblTeam:'Team',pAdd:'Add player',consent:'The players know that their activity in the game is saved in a log, together with the details they have entered, and sent to the University of Cádiz server.',toToss:'Go to the coin toss',
   tossTitle:'Who starts?',tossLine:'Heads: <b>{a}</b> starts. Tails: <b>{b}</b> starts.',heads:'Heads',tails:'Tails',flip:'Toss the coin',startGame:'Start playing',tossRes:'{side}! {team} starts.',pause:'Pause',
 modeThree:'Three rounds',modeHelpThree:'The same concepts are played three times: first described freely, then with one word only and finally with mime only. Teams take timed turns until each round’s concepts run out.',timeTurn:'Time per turn',
   lblForb:'Forbidden words',forbOn:'Show',forbOff:'Hide',smForb:'They appear under the concept (if you wrote them). If someone says one, the concept counts as missed or is passed.',noSay:'Don’t say:',
@@ -565,8 +565,27 @@ $('#sTest').onclick=async()=>{await askSensors();sensorAsked=false;clearInterval
 const XB='https://guessmywhat.app/xapi';
 function uuid(){return crypto.randomUUID?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)})}
 function actor(p){const a={objectType:'Agent',name:p.name};if(p.email)a.mbox='mailto:'+p.email.toLowerCase();else a.account={homePage:XB,name:p.dni||p.name};return a}
-function xlog(verb,label,p,objId,objName,result,ext){if(cfg.xapi!=='on'||!G)return;const L=t('xLang');G.log.push({id:uuid(),actor:p?actor(p):{objectType:'Group',name:cfg.title,member:players.map(actor)},verb:{id:'http://adlnet.gov/expapi/verbs/'+verb,display:{[L]:label}},object:{objectType:'Activity',id:XB+'/'+objId,definition:{name:{[L]:objName}}},timestamp:new Date().toISOString(),context:{registration:G.reg,platform:t('docTitle'),language:L,extensions:Object.assign({[XB+'/ext/game']:cfg.title},p&&p.dni?{[XB+'/ext/id']:p.dni}:{},ext||{})},...(result?{result}:{})})}
+function xlog(verb,label,p,objId,objName,result,ext){if(cfg.xapi!=='on'||!G)return;const L=t('xLang');G.log.push({id:uuid(),actor:p?actor(p):{objectType:'Group',name:cfg.title,member:players.map(actor)},verb:{id:'http://adlnet.gov/expapi/verbs/'+verb,display:{[L]:label}},object:{objectType:'Activity',id:XB+'/'+objId,definition:{name:{[L]:objName}}},timestamp:new Date().toISOString(),context:{registration:G.reg,platform:t('docTitle'),language:L,extensions:Object.assign({[XB+'/ext/game']:cfg.title},p&&p.dni?{[XB+'/ext/id']:p.dni}:{},ext||{})},...(result?{result}:{})});lrsSend(G.log[G.log.length-1])}
 
+
+/* ---------- envío al LRS de INDESS ---------- */
+// Cada declaración del registro se envía también al LRS. Si no hay conexión, queda en cola en el móvil (frente_xq) y se reenvía más tarde.
+const LRS={endpoint:'https://intraindess.uca.es/xapi-juego/',key:'771d8a253eb6df15fc7ede9046609bb5134cef0925ee900ef8c92d7799e21404',secret:'13121bfc7e603c64916d7d75b73f9ff5ac2cc731e17d9c6464bdf73a9108555a'};
+const GAME_IRI='https://lorenagmad.github.io/Guess-My-What',XQ='frente_xq';
+let lrsBusy=false;
+function lrsSend(st){if(!st)return;const L=(st.context&&st.context.language)||'es-ES';
+  const out=Object.assign({},st,{context:Object.assign({},st.context,{contextActivities:{grouping:[{objectType:'Activity',id:GAME_IRI,definition:{name:{[L]:'Guess My What?!'}}}]}})});
+  const q=store.get(XQ,[]);q.push(out);store.set(XQ,q.slice(-3000));lrsFlush()}
+async function lrsFlush(){if(lrsBusy)return;lrsBusy=true;
+  try{for(;;){const q=store.get(XQ,[]);if(!q.length)break;const st=q[0];let r;
+      try{r=await fetch(LRS.endpoint+'statements',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json','X-Experience-API-Version':'1.0.3',Authorization:'Basic '+btoa(LRS.key+':'+LRS.secret)},body:JSON.stringify(st)})}
+      catch(e){console.warn('xAPI no enviado (sin conexión), se reintentará',e);break}
+      // 401/403 (credenciales), 429 y 5xx: se deja en cola para más tarde; el resto de errores 4xx no se arreglan reintentando
+      if(!r.ok&&(r.status===401||r.status===403||r.status===429||r.status>=500)){console.warn('xAPI error',r.status);break}
+      if(!r.ok)console.warn('xAPI rechazado',r.status,await r.text().catch(()=>''));
+      store.set(XQ,store.get(XQ,[]).filter(x=>x.id!==st.id))}}
+  finally{lrsBusy=false}}
+window.addEventListener('online',lrsFlush);
 /* ---------- portada ---------- */
 function home(){$('#goResume').classList.toggle('hidden',!(G&&G.state!=='end'));show('home')}
 $('#goSetup').onclick=()=>{fillSetup();show('setup')};
@@ -779,6 +798,7 @@ async function download(filename,data){try{const dl=window.claude&&window.claude
 
 applyLang();
 home();
+lrsFlush();
 </script>
 </body>
 </html>
